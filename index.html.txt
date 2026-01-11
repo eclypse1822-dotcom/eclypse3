@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>ECLYPSE</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      color: white;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    section {
+      padding: 60px 20px;
+    }
+    .soldout {
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <section>
+    <h1>ECLYPSE</h1>
+    <p>DROP 001</p>
+  </section>
+
+  <section>
+    <h2>PRODUCTO</h2>
+    <p>Camisa ECLYPSE</p>
+    <p class="soldout">SOLD OUT</p>
+  </section>
+
+  <section>
+    <h2>LOOKBOOK</h2>
+    <p>Próximamente</p>
+  </section>
+
+</body>
+</html>
